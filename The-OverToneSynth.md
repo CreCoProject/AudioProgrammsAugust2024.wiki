@@ -91,7 +91,7 @@ https://www.hoffmanacademy.com/blog/what-is-harmony-in-music/
 
 https://creatorsinmusic.com/music-theory/harmony/
 
-# Western Harmony
+## Western Harmony
 https://www.britannica.com/art/harmony-music/Classical-Western-harmony
 
 https://www.reddit.com/r/musictheory/comments/z1ud6d/why_is_harmony_so_important_in_western_music_and/
@@ -147,7 +147,7 @@ https://cod.pressbooks.pub/physics1100/chapter/musical-sounds/
 
 https://whatismusic.info/chapters/whatismusic-4-sound-and-music.pdf
 
-# Intervals
+## Intervals
 https://musictheory.pugetsound.edu/mt21c/IntervalsIntroduction.html
 
 https://en.wikipedia.org/wiki/Interval_(music)
@@ -158,7 +158,7 @@ https://www.britannica.com/eb/article-9042627/interval
 
 http://gerdbreitenbach.de/lissajous/lissajous.html
 
-# Intervals Over Tone Series
+## Intervals Over Tone Series
 https://smbutterfield.github.io/ibmt17-18/08-overtones/a3-tx-1-overtones.html
 
 https://www.researchgate.net/figure/Overtone-series-with-intervals-labeled_fig1_241809763
@@ -169,7 +169,7 @@ https://www.youtube.com/watch?v=0lmS5lQ5MSU
 
 https://www.oberton.org/en/overtone-singing/harmonic-series/
 
-# Circle of Fifths
+## Circle of Fifths
 https://en.wikipedia.org/wiki/Circle_of_fifths
 
 https://www.musicca.com/circle-of-fifths
