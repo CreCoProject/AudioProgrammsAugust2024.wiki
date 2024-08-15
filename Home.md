@@ -20,3 +20,11 @@ Fifths can been found to but with little differences.
 In the Siamese Music Theory the Fifths are a little
 bit different to our exact Fifth So here I will play
 a little Melody with the Siamese Fifth.
+
+[[ The Chord Breaking Player ]]
+This was a Experiment with the LMMS System. The Idea
+was to create a poly phone Music only by give a 
+constant Note. And lets LMMS create two Arpeggios about
+this Constant Note. The first Arpeggio should construct
+a Organ Point, and the second should construct a really
+Melody. 
