@@ -1,181 +1,179 @@
-Welcome to the Over-Tone Synth. This is a
-little Script for the Suppercollider IDE.
-It plays a little Melody of Sounds in which
-the Connection of the Frequencies of this 
-Sounds are inspired from the OverTone Serie.
-Each following sound will bee a Over-Tone or
-a Difference Tone from the given Sounds. This
-Idea of Connections are very at the Basic of
-the western Harmony Concept in which Consonance
-can been explored by the gape between the 
-Frequencies in the OverTone Series. A other 
-fundamental Aspect of Harmony is coming from
-the Resonance the so called Difference Sounds.
-I hope somebody will like this little Script
+This will bee the Documentation of the
+Siamese Fifth Player. This Player will
+play a Melody made from the Circle of Fifths.
+But in this Version the Fifths are a little bit
+different to them of the original Western Harmony
+System. In this Version the Fifths are called
+from the Siamese Harmony System. So the fifths
+are more or less 15 Cents smaller as in the 
+original Western System. Such a Difference can been
+a entry point to a micro-tonal Music Style.
+And It can been read as a alternative to the 
+original Western Harmony System in an other
+Cultural Harmony System.
+I hope Somebody will like this Synth.
+
+## Siamese
+https://en.wikipedia.org/wiki/Culture_of_Thailand
+
+https://silkestate.io/era-of-siam/
+
+https://www.britannica.com/topic/history-of-Thailand
+
+https://www.afsusa.org/countries/thailand/
+
+https://en.wikipedia.org/wiki/Malaysian_Siamese
 
 ## SupperCollider
 https://supercollider.github.io/
 
 https://supercollider.github.io/examples
 
+https://supercollider.github.io/projects
+
 https://en.wikipedia.org/wiki/SuperCollider
 
-https://www.youtube.com/watch?v=vzspylL9Bh0
+https://www.youtube.com/watch?v=HCRXImVxgxw
 
-https://www.youtube.com/watch?v=sCWzcxEgxyo
+## Melody
+https://www.masterclass.com/articles/music-101-what-is-melody
 
-## Synth
-https://en.wikipedia.org/wiki/Synthesizer
+https://www.youtube.com/watch?v=Uuqitms-AqU
 
-https://en.wikibooks.org/wiki/Sound_Synthesis_Theory
+https://www.youtube.com/watch?v=78Y47CYdyVY
 
-http://www.acoustics.salford.ac.uk/acoustics_info/sound_synthesis/?content=index
+https://www.youtube.com/watch?v=-cnSY5Z7Ubk
 
-https://sites.google.com/site/learning4synthesizer/home
+https://en.wikipedia.org/wiki/Melody
 
-https://www.native-instruments.com/de/catalog/software/synths/?srsltid=AfmBOoqONeO6E2zs6EkzVAvgGTKSaZuM_QK29TqaR1Z3Yi6csgSEy6lX
+## Fifths
+https://en.wikipedia.org/wiki/Perfect_fifth
 
-## Over Tones
-https://en.wikipedia.org/wiki/Overtone
+https://en.wikipedia.org/wiki/All_fifths_tuning
 
-http://www.sengpielaudio.com/calculator-harmonics.htm
+https://www.musictheoryacademy.com/understanding-music/intervals/perfect-fifth/
 
-https://www.learner.org/series/exploring-the-world-of-music/timbre-the-color-of-music/
+https://music.stackexchange.com/questions/28870/what-is-a-perfect-fifth
 
-https://www.youtube.com/watch?v=C4j5zKc4GA8
+https://www.dummies.com/article/academics-the-arts/music/music-theory/unisons-octaves-fourths-and-fifths-in-music-theory-144452/
 
-https://www.reddit.com/r/musictheory/comments/jbcvfz/what_are_overtones_and_undertones/?rdt=58280
+## Circle of Fifths
+https://www.youtube.com/watch?v=SL_-gtCD2as
 
-## Over Tones Series
-https://en.wikipedia.org/wiki/Harmonic_series_(music)
+https://randscullard.com/CircleOfFifths/
 
-http://www.huygens-fokker.org/docs/intervals.html
+https://www.productionmusiclive.com/blogs/news/circle-of-fifths?srsltid=AfmBOopp8lvTc1O8IGl-hBEfyRz-aug8oF2-T-JK9WDpZ3gs_XlUY0EQ
 
-https://intmus.github.io/inttheory18-19/08-overtones/a1-overtones.html
+https://blog.landr.com/circle-of-fifths-infographic/
 
-https://thinkspace.ac.uk/blog/overtones_pt1/
+https://splice.com/blog/circle-of-fifths-chart/
 
-https://jazz-library.com/articles/overtone-series/
+## Alternative Fifths
+https://www.youtube.com/watch?v=wogJD1pqY9c
 
-## Difference
-https://dictionary.cambridge.org/dictionary/english/difference
+https://medium.com/@michaelkaulkin/the-angle-of-fifths-an-alternative-to-everyones-favorite-circle-e4aeb460124
 
-https://www.merriam-webster.com/dictionary/difference
+https://www.quora.com/There-is-a-circle-of-fifths-are-there-any-other-similar-musical-circles
 
-https://www.collinsdictionary.com/dictionary/english/difference
+https://joebloom.com/the-spiral-of-fifths-a-plausible-alternative-to-the-circle-of-fifths/
 
-https://en.wiktionary.org/wiki/difference
+https://blog.native-instruments.com/circle-of-fifths/
 
-https://www.britannica.com/dictionary/difference
+## Western Harmony
+https://www.youtube.com/watch?v=IJ9I0D7RGB8
 
-## Difference Sounds
-https://www.nde-ed.org/Physics/Sound/components.xhtml
+https://viva.pressbooks.pub/openmusictheory/chapter/intro-to-harmony/
 
-https://kaleidoskopmusik.de/projekte/sound-of-difference/
-
-https://languagelearning.stackexchange.com/questions/3982/how-to-start-hearing-the-difference-between-similar-sounds
-
-https://blog.e2english.com/ep-4-the-difference-between-b-p-v-sounds-everyday-english-podcast/
-
-https://www.epidemicsound.com/sound-effects/?
-_us=adwords_max&_usx=21374632507_&utm_source=google&utm_medium=paidsearch&utm_campaign=max_21374632507&utm_term=&gad_source=1&gclid=Cj0KCQjwzva1BhD3ARIsADQuPnUAY6JyERacHC5RQbxQ8UtuYhsxc0yPkgPjVfOz8suld9b7glMYogAaArHLEALw_wcB
-
-## Harmony
 https://en.wikipedia.org/wiki/Harmony
 
 https://web.archive.org/web/20090203220842/http://music.princeton.edu/~dmitri/ChordGeometries.html
 
-https://www.britannica.com/art/harmony-music
+https://www.violinschool.com/introduction-harmony/
 
-https://www.hoffmanacademy.com/blog/what-is-harmony-in-music/
-
-https://creatorsinmusic.com/music-theory/harmony/
-
-## Western Harmony
-https://www.britannica.com/art/harmony-music/Classical-Western-harmony
-
-https://www.reddit.com/r/musictheory/comments/z1ud6d/why_is_harmony_so_important_in_western_music_and/
-
-https://www.aesthetics.mpg.de/forschung/researchgroupcarmelraz/projects/the-hammers-and-the-bow-western-polyphony-the-metaphysics-of-unity-
-and-the-concept-of-harmony.html
-
-https://www.amazon.de/Goldman-Harmony-Western-Music-R/dp/0393097463
-
-https://human.libretexts.org/Bookshelves/Music/Music_Theory/Sound_Reasoning_(Brandt_and_McClure)/02%3A_Part_II-_Hearing_Harmony/2.02%3A_Harmony_in_Western_Music
-
-## other Cultures Harmony Systems
-https://musicscience.net/2021/09/12/separating-the-cultural-from-the-universal-in-harmony-perception/
-
-http://themusicsalon.blogspot.com/2011/11/non-western-harmony.html
-
-https://www.reddit.com/r/musictheory/comments/178aeo5/are_there_any_example_of_cultures_with_music/
-
-https://mcgovern.mit.edu/2020/06/16/universal-musical-harmony/
-
-https://ijae.springeropen.com/articles/10.1186/s41257-018-0010-6
-
-## Consonance
-https://study.com/academy/lesson/dissonance-in-music-definition-examples.html
-
-https://en.wikipedia.org/wiki/Consonance_and_dissonance
-
-https://web.archive.org/web/20160303203113/http://www.sohl.com/mt/maptone.html
-
-https://www.youtube.com/watch?v=lsapaauFoUQ
-
-http://www.johnsankey.ca/consonance.html
-
-## Frequencies
-https://en.wikipedia.org/wiki/Frequency
-
-http://www.sengpielaudio.com/calculator-notenames.htm
-
-http://onlinetonegenerator.com/
-
-https://www.britannica.com/science/frequency-physics
-
-https://study.com/learn/lesson/frequency-formula-unit-examples-wave.html
-
-## Sounds
-https://www.britannica.com/science/musical-sound
-
-https://www.linkedin.com/pulse/elements-musical-sound-a-fayez-jammal
-
-https://www.phys.unsw.edu.au/jw/musical-sounds-musical-instruments.html
-
-https://cod.pressbooks.pub/physics1100/chapter/musical-sounds/
-
-https://whatismusic.info/chapters/whatismusic-4-sound-and-music.pdf
-
-## Intervals
-https://musictheory.pugetsound.edu/mt21c/IntervalsIntroduction.html
-
+## Intervals in Western Harmony
 https://en.wikipedia.org/wiki/Interval_(music)
 
-https://archive.org/details/essentialsofmusi00gard
+https://archive.org/details/1918elementsofhar00emeruoft
 
-https://www.britannica.com/eb/article-9042627/interval
+https://www.youtube.com/watch?v=jNbCoU1lPFo
 
-http://gerdbreitenbach.de/lissajous/lissajous.html
+https://www.phys.uconn.edu/~gibson/Notes/Section3_8/Sec3_8.htm
 
-## Intervals Over Tone Series
-https://smbutterfield.github.io/ibmt17-18/08-overtones/a3-tx-1-overtones.html
+https://www.learnjazzstandards.com/blog/music-intervals-fundamentals/
 
-https://www.researchgate.net/figure/Overtone-series-with-intervals-labeled_fig1_241809763
+## Non Western Harmony
+http://themusicsalon.blogspot.com/2011/11/non-western-harmony.html
 
-https://musucate.weebly.com/interval-building.html
+https://www.reddit.com/r/musictheory/comments/ny3ahj/harmony_in_nonwestern_music/
 
-https://www.youtube.com/watch?v=0lmS5lQ5MSU
+https://music.stackexchange.com/questions/74003/non-western-music-with-tonic-predominant-dominant-or-something-like-it
 
-https://www.oberton.org/en/overtone-singing/harmonic-series/
+https://www.quora.com/How-do-non-Western-theories-of-music-compare-to-Western-musicology
 
-## Circle of Fifths
-https://en.wikipedia.org/wiki/Circle_of_fifths
+https://www.britannica.com/art/musical-form/Non-Western-forms
 
-https://www.musicca.com/circle-of-fifths
+## Intervals in non Western Harmony
+https://news.mit.edu/2020/universal-musical-harmony-0701
 
-https://www.youtube.com/watch?v=O43EBVnwNvo
+https://www.hhawes.com/post/harmony-and-harmonic-intervals
 
-https://www.youtube.com/watch?v=wRg-oj74TsI
+https://www.thegearpage.net/board/index.php?threads/vocal-harmonies-in-non-western-music.1858836/
 
-https://www.classicfm.com/discover-music/music-theory/circle-of-fifths/
+https://sites.google.com/view/musicalharmonysite/part-i-general-music-theory/intervals/consonant-and-dissonant-intervals
+
+http://www.infotaste.com/microtonality-tonality-harmony-problem-of-experiencing-studying-preserving-ancient-non-western-world-music/
+
+## Music from non European Cultures
+https://musicfans.stackexchange.com/questions/10463/what-are-the-non-european-classical-musics
+
+https://www.reddit.com/r/classicalmusic/comments/kn2ltr/music_of_european_composers_that_was_influenced/
+
+https://www.quora.com/What-are-examples-of-structurally-complex-music-in-non-European-cultures
+
+https://www.jstor.org/stable/43560679
+
+https://icareifyoulisten.com/2023/03/the-dust-of-colonialism-eurocentrism-in-art-music/
+
+## Pythagoras
+https://en.wikipedia.org/wiki/Pythagoras
+
+https://www.bbc.co.uk/programmes/b00p693b
+
+https://plato.stanford.edu/entries/pythagoras/
+
+http://www-history.mcs.st-andrews.ac.uk/Mathematicians/Pythagoras.html
+
+http://www.math.tamu.edu/~don.allen/history/pythag/pythag.html
+
+## Music Intervals by Pythagoras
+https://en.wikipedia.org/wiki/Pythagorean_interval
+
+https://www.phys.uconn.edu/~gibson/Notes/Section3_2/Sec3_2.htm
+
+https://en.wikipedia.org/wiki/Pythagorean_tuning
+
+http://in.music.sc.edu/fs/bain/atmi02/pst/index.html
+
+http://www.medieval.org/emfaq/harmony/pyth.html
+
+## Mathematics in Music
+https://en.wikipedia.org/wiki/Music_and_mathematics
+
+https://arxiv.org/abs/1912.12877
+
+http://www-personal.umd.umich.edu/~tmfiore/1/musictotal.pdf
+
+http://thinkzone.wlonk.com/Music/12Tone.htm
+
+http://sonantometry.blogspot.com/
+
+## Mathematics in Music Intervals
+https://www.notreble.com/buzz/2010/02/04/math-and-music-intervals/
+
+https://en.wikipedia.org/wiki/Interval_ratio
+
+https://www.ams.jhu.edu/dan-mathofmusic/notes-intervals/
+
+http://fmwww.bc.edu/gross/MT007/NumLe23.html
+
+https://brilliant.org/wiki/mathematics-of-music/
