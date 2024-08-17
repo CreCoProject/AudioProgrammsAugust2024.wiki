@@ -27,4 +27,12 @@ was to create a poly phone Music only by give a
 constant Note. And lets LMMS create two Arpeggios about
 this Constant Note. The first Arpeggio should construct
 a Organ Point, and the second should construct a really
-Melody. 
+Melody.
+
+[[ The demised Fifth Player ]]
+In most non Western Cultures there exists a Fifth too.
+But this fifths are mostly different to the exact Fifth
+from Western Culture. So In this Example I tried to make
+a fifth Runner with more demised Fifths. This Synth plays
+fifths too but 20 to 30 Cents flatter. This can been 
+interpreted as a Starting Point for mircotonal Music.
