@@ -36,3 +36,12 @@ from Western Culture. So In this Example I tried to make
 a fifth Runner with more demised Fifths. This Synth plays
 fifths too but 20 to 30 Cents flatter. This can been 
 interpreted as a Starting Point for mircotonal Music.
+
+[[ Organ Point Chord Breaking Melodier ]]
+This is another Version of the Chord Breaking Melody
+Concept. As in the other Chord Breaking Melodier, here
+a Melody is created by simply breaking the Chord with
+a Aperggio. The difference is that here the Base Line is
+constructed by a Organ Point. So this gives the thing
+more drive. A Organ Point is also a good idea to make
+music with a good sound.
