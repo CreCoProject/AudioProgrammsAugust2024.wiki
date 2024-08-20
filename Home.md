@@ -45,3 +45,11 @@ a Aperggio. The difference is that here the Base Line is
 constructed by a Organ Point. So this gives the thing
 more drive. A Organ Point is also a good idea to make
 music with a good sound.
+
+[[ Big Third Runner ]]
+This is a example of a other Kind of Circle Player.
+Here instead of a Circle of Fifth this of Thirds is
+the basis for creating a Melody. But in this way there
+are two kinds of Thirds Major and Minor Thirds here from
+me called Big and Small Thirds. In this Example I choose
+the major big Thirds. 
