@@ -53,3 +53,12 @@ the basis for creating a Melody. But in this way there
 are two kinds of Thirds Major and Minor Thirds here from
 me called Big and Small Thirds. In this Example I choose
 the major big Thirds. 
+
+[[ Small Third Runner ]]
+This is another Example of a Kind of Third Circle Player.
+In the above Third Player we have used Major also called
+Big Third Intervalls. Here we are use Minor also called
+small Thirds. In Music there are three Classes of Consonant
+Intervalls the Fifth the Fourth and the two kinds of Thirds.
+The Fourths and the Fifths are pure Intervals in Music. The
+Thirds are been in two Classes the Major an Minor Classes.
