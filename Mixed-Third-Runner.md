@@ -11,11 +11,35 @@ such a Chord defines the Character of the
 Chord. I hope somebody will like this little
 Script.
 
-SupperCollider
-Synth
-Chords
-Fifths
-Thirds
+## SupperCollider
+https://supercollider.github.io/
+https://supercollider.github.io/examples
+https://supercollider.github.io/projects
+https://github.com/supercollider/supercollider
+https://en.wikipedia.org/wiki/SuperCollider
+
+## Synth
+https://en.wikipedia.org/wiki/Synthesizer
+http://www.acoustics.salford.ac.uk/acoustics_info/sound_synthesis/?content=index
+https://sites.google.com/site/learning4synthesizer/home
+https://www.antarestech.com/community/what-are-synths-in-music
+https://www.antarestech.com/community/what-are-synths-in-music
+
+## Chords
+https://britannica.com/art/chord-music
+https://en.wikipedia.org/wiki/Chord_(music)
+https://en.wikiquote.org/wiki/Special:Search/Chord_(music)
+https://commons.wikimedia.org/wiki/Category:Chords
+https://www.musictheory.net/lessons/40
+
+## Fifths in Music
+https://en.wikipedia.org/wiki/Perfect_fifth
+https://en.wikipedia.org/wiki/All_fifths_tuning
+https://imusician.pro/en/resources/blog/the-circle-of-fifths-a-guide-to-better-music-theory
+https://www.productionmusiclive.com/blogs/news/circle-of-fifths
+https://splice.com/blog/circle-of-fifths-chart/
+
+Thirds in Music
 Fifths in Chords
 Thirds in Chords
 Classes of Chords
