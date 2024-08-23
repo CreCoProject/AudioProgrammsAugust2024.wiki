@@ -62,3 +62,12 @@ small Thirds. In Music there are three Classes of Consonant
 Intervalls the Fifth the Fourth and the two kinds of Thirds.
 The Fourths and the Fifths are pure Intervals in Music. The
 Thirds are been in two Classes the Major an Minor Classes.
+
+[[ Mixed Third Runner ]]
+The two last Third Runners gives us the Small / Minor and
+Big / Major Thirds. So naturally in Music there are not 
+Minor excluvie or Major Thirds. So the next Step will
+naturally bee to mix this Classes of Thirds. So this Synth
+will create a little Melody with this Thirds. The next Third
+Runners will work future with this booth Classes of Thirds
+simulanusly.
