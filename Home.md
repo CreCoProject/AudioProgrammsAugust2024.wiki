@@ -99,3 +99,12 @@ Interval. This Interval is the most dissonts in the normal
 arithmetic and geometric Intervals. Arithmetic is here
 the linear Midle. Geometric Midle instead represent the
 Exponential Nature of Musical Harmony.
+
+[[ The Seventh Runner ]]
+This little SupperCollier Synth Script will play a Melody
+only created with 7th Intervals. This Intervals will later
+bee the Basis for building a new Scale. The Sevenths are
+importing in Musical Harmony. They are like the Second
+which are there Counterparts very dissonant. But in contrast
+to the Tritonus - which is not true part of the Diatonic
+Scale - they are.
