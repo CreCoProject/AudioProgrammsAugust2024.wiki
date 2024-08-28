@@ -71,3 +71,12 @@ naturally bee to mix this Classes of Thirds. So this Synth
 will create a little Melody with this Thirds. The next Third
 Runners will work future with this booth Classes of Thirds
 simulanusly.
+
+[[ Parallel Third Processing ]]
+This is a little SupperCollider Synth Script who plays a
+little Composition made from Third Intervalls. This 
+Composition is build from three Melodies who are playing
+in parallel. So I introduce here a Aspect of polyphonie.
+The hearing Sound can been Interpreted as a Harmonic
+Cluster. Such Clusters are build then from the main building
+Blocks for Chords the Thirds.
