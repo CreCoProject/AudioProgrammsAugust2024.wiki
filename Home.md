@@ -80,3 +80,12 @@ in parallel. So I introduce here a Aspect of polyphonie.
 The hearing Sound can been Interpreted as a Harmonic
 Cluster. Such Clusters are build then from the main building
 Blocks for Chords the Thirds.
+
+[[ Harmonic Melodic Third Runner ]]
+This is a little SupperCollider Synth Script who plays
+a little bit more complex Composition. In this Composition
+is given a master Voice and a Accompaintment Voice.
+Both Voices are build by two different Kinds of Thirds.
+Here Major Thirds are used for the Harmonic in the 
+Master Voice, in contrast Minor Thirds are used for
+the Counterpoint of the Accompaintment Voice.
