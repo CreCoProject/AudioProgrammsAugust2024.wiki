@@ -109,7 +109,7 @@ which are there Counterparts very dissonant. But in contrast
 to the Tritonus - which is not true part of the Diatonic
 Scale - they are.
 
-[[ Mixed4z5u6z7 Runner ]
+[[ Mixed4z5u6z7 Runner ]]
 The complicated Name for this SupperCollider Synth Script
 will get from the two Kinds of Intervals I have used here.
 The first is the pure Quart also kown as Fourth. the
