@@ -117,3 +117,12 @@ Second from the minor Third. Booth Intervals are in normaly
 only the second version one would try. Normaly one would use
 the perfect Fifth and the major Third. But here I have used
 the other One.
+
+[[ Seventh Scale Quint Runner ]]
+Just we came to a Set of Runners in which we not more use
+the normal 12 Tone Equal Temperated Scale. Now we use a 
+Scale constructed from stacked Sevenths which for the
+Scala is rearanged in one Octave. This player now will
+play a Melody of Quints also known as Fiths quantisied
+to this Scale. The Quint we know as the Fundamentalst
+Harmonic Building Block.
