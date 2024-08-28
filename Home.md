@@ -89,3 +89,13 @@ Both Voices are build by two different Kinds of Thirds.
 Here Major Thirds are used for the Harmonic in the 
 Master Voice, in contrast Minor Thirds are used for
 the Counterpoint of the Accompaintment Voice.
+
+[[ Tritonus Runner ]]
+This is a little SupperCollider Synth Script which plays
+a little Melody of Tritonus Intervalls. Tritonuses are the
+devil in Music. No other Interval has so much Drive as this
+Interval. This Interval is the most dissonts in the normal
+12 Tone Scale. Tritonuses are the changing Point between
+arithmetic and geometric Intervals. Arithmetic is here
+the linear Midle. Geometric Midle instead represent the
+Exponential Nature of Musical Harmony.
