@@ -126,3 +126,11 @@ Scala is rearanged in one Octave. This player now will
 play a Melody of Quints also known as Fiths quantisied
 to this Scale. The Quint we know as the Fundamentalst
 Harmonic Building Block.
+
+[[ Seventh Scale Quint Quart Player ]]
+This is a little SupperCollider Synth System Script
+which is nearly simmilar to the above Quint Runner
+for this Scale. The main difference is that this
+Script plays Fourth also known as Quarts too. So
+this Synth Script plays a more interesting Composition
+Quarts and Quints are complemetary too.
